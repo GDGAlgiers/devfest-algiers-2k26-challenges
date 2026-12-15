@@ -36,6 +36,7 @@ More details are in [`challenges/`](challenges/README.md).
 ├── RULES.md                 # Competition rules and challenge selection
 ├── CODE_OF_CONDUCT.md       # Behavior and venue rules
 ├── challenges/              # Challenge index and briefs
+├── LICENSE
 └── docs/
     ├── submission-guide.md  # Deliverables, deadline, forms
     └── DevFest Hackathon Participant Guide.pdf
@@ -54,7 +55,3 @@ All participants, organizers, and mentors must follow the [Code of Conduct](CODE
 ## Contact
 
 Reach the organizing team through the contacts listed in the [Code of Conduct](CODE_OF_CONDUCT.md#contacts).
-
----
-
-Good luck, and may the best hacker win!
